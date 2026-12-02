@@ -168,4 +168,6 @@ def run_interface(analyze=None):
         else: st.write(results)
         st.info('Diaqnoz və müalicə üçün həkimə müraciət edin.')
 
-if __name__=='__main__': run_interface()
+if __name__ == "__main__":
+    from inference_engine import analyze_symptoms
+    run_interface(analyze=analyze_symptoms)
